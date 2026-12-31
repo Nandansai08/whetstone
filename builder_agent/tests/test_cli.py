@@ -448,6 +448,8 @@ def test_progress_renderer_handles_chunk(capsys):
     renderer("chunk", {"chunk": "def add(a, b):\n"})
     renderer("chunk", {"chunk": "    return a + b"})
     renderer("critiquing", {})
+    # A leaked spinner thread calls the time.sleep that test_llm.py mocks.
+    spinner.stop()
 
     captured = capsys.readouterr().out
 
