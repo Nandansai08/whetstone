@@ -30,7 +30,7 @@ dependencies = [
 [project.optional-dependencies]
 anthropic = ["anthropic>=2.18.0"]
 embeddings = ["sentence-transformers>=5.6.0"]
-voyage = ["voyageai>=0.6.0"]
+voyage = ["voyageai>=0.6.1"]
 web = [
     "fastapi>=0.170.1",
     "uvicorn>=0.54.0",
