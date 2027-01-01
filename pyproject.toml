@@ -24,7 +24,7 @@ classifiers = [
 ]
 dependencies = [
     "openai>=3.61.0",
-    "python-dotenv>=1.2.4",
+    "python-dotenv>=1.2.5",
 ]
 
 [project.optional-dependencies]
